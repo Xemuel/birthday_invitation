@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>战老百岁华诞邀请函</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes cloudFloat {
+          0%, 100% { transform: translate(0, 0); }
+          50% { transform: translate(30px, -15px); }
+        }
+        
+        @keyframes cloudFloat2 {
+          0%, 100% { transform: translate(0, 0); }
+          50% { transform: translate(-25px, 20px); }
+        }
+        
+        .cloud-layer-1 {
+          position: fixed;
+          inset: 0;
+          background-image: url("data:image/svg+xml,%3Csvg width='400' height='300' xmlns='http://www.w3.org/2000/svg'%3E%3Cg opacity='0.25'%3E%3Cpath d='M80,150 Q100,120 130,140 Q160,110 190,135 Q220,120 250,145 Q280,130 310,150' stroke='%23D4AF37' stroke-width='3' fill='none'/%3E%3Cpath d='M60,180 Q90,160 120,175 Q150,155 180,170 Q210,160 240,175' stroke='%23DAA520' stroke-width='2.5' fill='none'/%3E%3Cpath d='M100,200 Q130,185 160,195 Q190,180 220,195' stroke='%23B8860B' stroke-width='2' fill='none'/%3E%3C/g%3E%3C/svg%3E");
+          background-size: 400px 300px;
+          background-repeat: repeat;
+          pointer-events: none;
+          animation: cloudFloat 15s ease-in-out infinite;
+          z-index: 1;
+        }
+        
+        .cloud-layer-2 {
+          position: fixed;
+          inset: 0;
+          background-image: url("data:image/svg+xml,%3Csvg width='500' height='350' xmlns='http://www.w3.org/2000/svg'%3E%3Cg opacity='0.2'%3E%3Cpath d='M100,180 Q140,150 180,170 Q220,145 260,165 Q300,150 340,170' stroke='%23FFD700' stroke-width='2.5' fill='none'/%3E%3Cpath d='M50,220 Q90,195 130,210 Q170,190 210,205' stroke='%23F0E68C' stroke-width='2' fill='none'/%3E%3C/g%3E%3C/svg%3E");
+          background-size: 500px 350px;
+          background-repeat: repeat;
+          background-position: 50px 50px;
+          pointer-events: none;
+          animation: cloudFloat2 20s ease-in-out infinite;
+          z-index: 1;
+        }
+        
+        .decorative-pattern {
+          background-image: 
+            radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.08) 0%, transparent 60%),
+            radial-gradient(circle at 80% 70%, rgba(218, 165, 32, 0.06) 0%, transparent 60%);
+        }
+        
+        body {
+            font-family: 'STSong', 'SimSun', serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-amber-50" style="background-image: url('https://youke1.picui.cn/s1/2025/10/26/68fd967c86025.jpg'); background-size: 500px auto; background-repeat: repeat; background-position: center; background-attachment: fixed; position: relative;">
+    <div style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(rgba(127, 29, 29, 0.80), rgba(69, 10, 10, 0.85)); pointer-events: none; z-index: 1;"></div>
+    <div class="cloud-layer-1" style="z-index: 2;"></div>
+    <div class="cloud-layer-2" style="z-index: 2;"></div>
+    
+    <div class="relative decorative-pattern" style="z-index: 10;">
+        <!-- 顶部装饰 -->
+        <div class="w-full h-2 bg-gradient-to-r from-transparent via-amber-500/70 to-transparent"></div>
+        <div class="w-full h-24 bg-gradient-to-b from-red-900/50 via-transparent to-transparent"></div>
+        
+        <!-- 主标题 -->
+        <div class="text-center px-4 py-12 relative">
+            <div class="max-w-xl mx-auto relative">
+                <div class="border-2 border-amber-500/80 rounded-2xl p-12 bg-gradient-to-br from-red-900/95 to-red-950/95 shadow-2xl backdrop-blur-md relative overflow-hidden">
+                    <!-- 四角装饰 -->
+                    <div class="absolute top-3 left-3 w-8 h-8">
+                        <div class="absolute top-0 left-0 w-full h-0.5 bg-gradient-to-r from-amber-400 to-transparent"></div>
+                        <div class="absolute top-0 left-0 h-full w-0.5 bg-gradient-to-b from-amber-400 to-transparent"></div>
+                    </div>
+                    <div class="absolute top-3 right-3 w-8 h-8">
+                        <div class="absolute top-0 right-0 w-full h-0.5 bg-gradient-to-l from-amber-400 to-transparent"></div>
+                        <div class="absolute top-0 right-0 h-full w-0.5 bg-gradient-to-b from-amber-400 to-transparent"></div>
+                    </div>
+                    <div class="absolute bottom-3 left-3 w-8 h-8">
+                        <div class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-amber-400 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 h-full w-0.5 bg-gradient-to-t from-amber-400 to-transparent"></div>
+                    </div>
+                    <div class="absolute bottom-3 right-3 w-8 h-8">
+                        <div class="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-l from-amber-400 to-transparent"></div>
+                        <div class="absolute bottom-0 right-0 h-full w-0.5 bg-gradient-to-t from-amber-400 to-transparent"></div>
+                    </div>
+                    
+                    <div class="relative z-10">
+                        <div class="text-amber-400 text-2xl mb-4 tracking-widest font-bold">恭贺</div>
+                        <h1 class="text-6xl font-bold text-amber-300 mb-4 tracking-widest drop-shadow-2xl" style="text-shadow: 0 0 30px rgba(251, 191, 36, 0.5)">
+                            "姜"湖四海
+                        </h1>
+                        <h2 class="text-5xl font-bold text-amber-200 mb-6 tracking-wide" style="text-shadow: 0 0 20px rgba(251, 191, 36, 0.3)">
+                            福寿延年
+                        </h2>
+                        
+                        <div class="flex items-center justify-center gap-4 my-6">
+                            <div class="w-20 h-px bg-gradient-to-r from-transparent via-amber-400 to-amber-500"></div>
+                            <svg width="20" height="20" viewBox="0 0 20 20" class="text-amber-400">
+                                <circle cx="10" cy="10" r="3" fill="currentColor"/>
+                                <circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                            </svg>
+                            <div class="w-3 h-3 bg-amber-400 transform rotate-45"></div>
+                            <svg width="20" height="20" viewBox="0 0 20 20" class="text-amber-400">
+                                <circle cx="10" cy="10" r="3" fill="currentColor"/>
+                                <circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                            </svg>
+                            <div class="w-20 h-px bg-gradient-to-l from-transparent via-amber-400 to-amber-500"></div>
+                        </div>
+                        
+                        <p class="text-amber-100 text-2xl tracking-widest font-bold">战老百岁华诞</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 寿辰信息 -->
+        <div class="max-w-xl mx-auto px-4 py-8">
+            <div class="bg-gradient-to-br from-amber-50 via-white to-amber-50 text-red-950 rounded-2xl shadow-2xl p-10 border border-amber-400/50 relative">
+                <div class="absolute top-0 left-0 w-16 h-16 border-t-2 border-l-2 border-amber-500 rounded-tl-2xl"></div>
+                <div class="absolute top-0 right-0 w-16 h-16 border-t-2 border-r-2 border-amber-500 rounded-tr-2xl"></div>
+                <div class="absolute bottom-0 left-0 w-16 h-16 border-b-2 border-l-2 border-amber-500 rounded-bl-2xl"></div>
+                <div class="absolute bottom-0 right-0 w-16 h-16 border-b-2 border-r-2 border-amber-500 rounded-br-2xl"></div>
+                
+                <div class="text-center mb-8">
+                    <div class="inline-block px-8 py-3 bg-gradient-to-r from-red-800 via-red-900 to-red-800 text-amber-100 rounded-full text-2xl font-bold mb-6 shadow-lg">
+                        诚挚邀请
+                    </div>
+                    <p class="text-lg leading-relaxed mb-5 text-red-900">
+                        爷爷今年喜迎<span class="font-bold text-red-800 text-xl">百岁</span>华诞，值此良辰吉日，特设宴邀请至亲好友共聚一堂，同贺佳节。
+                    </p>
+                    <p class="text-lg leading-relaxed text-red-900">
+                        爷爷亲自为大家准备了精心挑选的礼物，我们这些孙辈也精心筹备了节目表演，诚邀各位长辈和小朋友们一同参与这场<span class="font-bold text-red-800 text-xl">温馨难忘</span>的生日派对！
+                    </p>
+                </div>
+
+                <div class="space-y-6 bg-gradient-to-br from-white via-amber-50/30 to-white rounded-2xl p-8 shadow-inner border border-amber-300/30">
+                    <div class="flex items-start gap-5">
+                        <div class="text-4xl flex-shrink-0 mt-1">📅</div>
+                        <div class="flex-1">
+                            <div class="font-bold text-red-900 text-xl mb-3 pb-2 border-b border-amber-400/50">日期时间</div>
+                            <div class="text-red-900 font-medium text-lg mb-3">2025年11月9日（农历九月十八）</div>
+                            <div class="inline-block bg-gradient-to-r from-red-800 to-red-900 text-amber-100 px-6 py-3 rounded-xl font-bold text-lg shadow-md">
+                                11:30 入席 | 12:00 准时开席
+                            </div>
+                            <div class="text-sm text-red-700 mt-3 bg-red-50 px-3 py-2 rounded-lg inline-block">
+                                预计持续2小时，敬请预留充足时间
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent my-4"></div>
+
+                    <div class="flex items-start gap-5">
+                        <div class="text-4xl flex-shrink-0 mt-1">📍</div>
+                        <div class="flex-1">
+                            <div class="font-bold text-red-900 text-xl mb-3 pb-2 border-b border-amber-400/50">宴席地点</div>
+                            <div class="bg-gradient-to-br from-amber-100 to-amber-50 rounded-xl p-5 border border-amber-300 shadow-sm">
+                                <div class="text-red-900 font-bold text-lg mb-2">四海一品 · 二楼上品房</div>
+                                <div class="text-red-800 text-base leading-relaxed">
+                                    广东省广州市番禺区洛浦街<br/>
+                                    五洲装饰城沿江路段
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent my-4"></div>
+
+                    <div class="flex items-start gap-5">
+                        <div class="text-4xl flex-shrink-0 mt-1">🎊</div>
+                        <div class="flex-1">
+                            <div class="font-bold text-red-900 text-xl mb-4 pb-2 border-b border-amber-400/50">精彩安排</div>
+                            <div class="space-y-3">
+                                <div class="flex items-start gap-4 bg-gradient-to-r from-amber-50/80 to-transparent p-3 rounded-lg">
+                                    <div class="w-2 h-2 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full mt-2 flex-shrink-0 shadow-sm"></div>
+                                    <span class="text-red-900 text-base leading-relaxed">珍馐美馔，共享天伦之乐</span>
+                                </div>
+                                <div class="flex items-start gap-4 bg-gradient-to-r from-amber-50/80 to-transparent p-3 rounded-lg">
+                                    <div class="w-2 h-2 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full mt-2 flex-shrink-0 shadow-sm"></div>
+                                    <span class="text-red-900 text-base leading-relaxed">孙辈倾情献艺，才艺精彩纷呈</span>
+                                </div>
+                                <div class="flex items-start gap-4 bg-gradient-to-r from-amber-50/80 to-transparent p-3 rounded-lg">
+                                    <div class="w-2 h-2 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full mt-2 flex-shrink-0 shadow-sm"></div>
+                                    <span class="text-red-900 text-base leading-relaxed">趣味互动游戏，欢声笑语不断</span>
+                                </div>
+                                <div class="flex items-start gap-4 bg-gradient-to-r from-amber-50/80 to-transparent p-3 rounded-lg">
+                                    <div class="w-2 h-2 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full mt-2 flex-shrink-0 shadow-sm"></div>
+                                    <span class="text-red-900 text-base leading-relaxed">共切寿桃蛋糕，许下百岁心愿</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-red-800 mt-5 italic bg-gradient-to-r from-amber-100 via-amber-50 to-transparent px-5 py-4 rounded-xl border-l-4 border-amber-600 shadow-sm">
+                                <span class="text-xl mr-2">✨</span>更多精彩环节，当日揭晓惊喜
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 照片轮播 -->
+        <div class="max-w-xl mx-auto px-4 py-8">
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center gap-3 px-8 py-3 bg-gradient-to-r from-amber-600 via-amber-700 to-amber-600 text-white rounded-full text-xl font-bold shadow-xl">
+                    <span>快乐时光</span>
+                </div>
+            </div>
+            
+            <div id="photoCarousel" class="relative rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-red-800/90 to-red-900/95">
+                <div class="absolute inset-2 rounded-2xl border border-amber-400/30 pointer-events-none z-10"></div>
+                
+                <div class="relative h-96">
+                    <!-- 照片容器 -->
+                    <div id="photoContainer" class="w-full h-full"></div>
+                </div>
+                
+                <!-- 轮播点 -->
+                <div id="carouselDots" class="absolute bottom-6 left-0 right-0 flex justify-center gap-3 z-20"></div>
+            </div>
+        </div>
+
+        <!-- 参会信息登记 - 问卷链接 -->
+        <div class="max-w-xl mx-auto px-4 py-8">
+            <div class="bg-gradient-to-br from-amber-50 via-white to-amber-50 rounded-2xl shadow-2xl p-10 border border-amber-400/50 relative">
+                <!-- 精致的角装饰 -->
+                <div class="absolute top-0 left-0 w-12 h-12 border-t-2 border-l-2 border-amber-500 rounded-tl-2xl"></div>
+                <div class="absolute top-0 right-0 w-12 h-12 border-t-2 border-r-2 border-amber-500 rounded-tr-2xl"></div>
+                <div class="absolute bottom-0 left-0 w-12 h-12 border-b-2 border-l-2 border-amber-500 rounded-bl-2xl"></div>
+                <div class="absolute bottom-0 right-0 w-12 h-12 border-b-2 border-r-2 border-amber-500 rounded-br-2xl"></div>
+                
+                <div class="text-center mb-8">
+                    <div class="inline-block px-8 py-3 bg-gradient-to-r from-red-800 via-red-900 to-red-800 text-amber-100 rounded-full text-2xl font-bold mb-4 shadow-lg">
+                        参会信息登记
+                    </div>
+                    <p class="text-red-800 text-base mb-3">请填写以下信息，以便我们做好接待安排</p>
+                    <p class="text-red-700 text-sm">点击下方按钮填写参会信息</p>
+                </div>
+                
+                <!-- 问卷信息说明 -->
+                <div class="bg-gradient-to-br from-white via-amber-50/30 to-white rounded-2xl p-8 shadow-inner border border-amber-300/30 mb-8">
+                    <div class="space-y-4 text-red-900 text-base">
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">📝</span>
+                            <span>您的姓名、联系电话</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">👨‍👩‍👧‍👦</span>
+                            <span>同行人数（成人/儿童）</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">🚄</span>
+                            <span>到达广州的日期和时间</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">💬</span>
+                            <span>其他备注说明</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 跳转按钮 -->
+                <a href="https://sbutxwa6br.feishu.cn/share/base/form/shrcnu5FjRlKlPjPpqVv2BTHjFD" 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="block w-full bg-gradient-to-r from-red-800 via-red-900 to-red-800 text-amber-50 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:shadow-amber-500/20 hover:from-red-900 hover:via-red-950 hover:to-red-900 transition-all duration-300 transform hover:scale-[1.02] border border-amber-500/50 text-center">
+                    点击填写参会信息 →
+                </a>
+                <div class="text-center mt-6 text-red-700 text-sm">
+                    <p>🔒 您的信息将被安全保存</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 温馨提示 -->
+        <div class="max-w-xl mx-auto px-4 py-6">
+            <div class="bg-gradient-to-br from-amber-100 via-amber-50 to-white rounded-2xl shadow-2xl p-8 border border-amber-400/50 text-red-950 relative">
+                <div class="absolute left-0 top-1/2 -translate-y-1/2 w-1.5 h-2/3 bg-gradient-to-b from-transparent via-amber-500 to-transparent rounded-r-full"></div>
+                
+                <div class="flex items-center justify-center gap-4 mb-6">
+                    <div class="w-16 h-px bg-gradient-to-r from-transparent to-amber-400"></div>
+                    <h3 class="text-2xl font-bold text-red-900">温馨提示</h3>
+                    <div class="w-16 h-px bg-gradient-to-l from-transparent to-amber-400"></div>
+                </div>
+                
+                <div class="space-y-5 text-base leading-relaxed">
+                    <p class="text-red-900 text-lg">
+                        十一月的广州天气凉爽宜人，秋高气爽，正是出行的好时节。诚邀各位穿上您最喜欢的秋装，背上小包包，带着愉悦的心情前来赴宴！
+                    </p>
+                    <div class="bg-gradient-to-r from-red-50 via-red-50/50 to-transparent p-5 rounded-xl border-l-4 border-red-800">
+                        <p class="text-red-900 font-bold text-lg">
+                            让我们共同见证这难得的百岁盛典，分享这份喜悦与祝福，留下珍贵的回忆！
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 联系方式 -->
+        <div class="max-w-xl mx-auto px-4 py-6 pb-12">
+            <div class="bg-gradient-to-br from-red-800/95 via-red-900/95 to-red-800/95 rounded-2xl shadow-2xl p-8 border-2 border-amber-500/80 text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl"></div>
+                
+                <div class="relative z-10">
+                    <div class="text-amber-300 font-bold mb-4 text-xl tracking-wide">筵席公关总管</div>
+                    <div class="text-amber-100 text-3xl mb-4 font-bold">思琪</div>
+                    <div class="inline-block bg-gradient-to-r from-amber-100 to-amber-50 text-red-900 px-8 py-3 rounded-2xl text-xl font-bold mb-2 shadow-xl">
+                        📱 13794368547
+                    </div>
+                    <div class="text-amber-200 text-base mb-5">
+                        （微信同号）
+                    </div>
+                    <div class="text-amber-300 text-base bg-red-800/50 py-4 px-6 rounded-xl backdrop-blur-sm border border-amber-500/40">
+                        如有任何疑问，欢迎随时来电咨询
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部装饰 -->
+        <div class="text-center pb-16 px-4">
+            <div class="flex items-center justify-center gap-4 mb-4">
+                <div class="w-20 h-px bg-gradient-to-r from-transparent to-amber-400"></div>
+                <div class="w-2.5 h-2.5 bg-amber-400 rounded-full"></div>
+                <div class="w-2.5 h-2.5 bg-amber-400 rounded-full"></div>
+                <div class="w-2.5 h-2.5 bg-amber-400 rounded-full"></div>
+                <div class="w-20 h-px bg-gradient-to-l from-transparent to-amber-400"></div>
+            </div>
+            <div class="text-amber-400 text-xl font-bold tracking-widest mb-3">
+                福如东海 寿比南山
+            </div>
+            <div class="text-amber-500 text-lg">
+                百年好合 阖家欢乐
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 照片轮播功能
+        const photos = [
+            { url: 'https://youke1.picui.cn/s1/2025/10/25/68fce4586e723.jpg' },
+            { url: 'https://youke1.picui.cn/s1/2025/10/25/68fce4592841e.jpg' },
+            { url: 'https://youke1.picui.cn/s1/2025/10/25/68fce4592d0f7.jpg' }
+        ];
+        
+        let currentIndex = 0;
+        const photoContainer = document.getElementById('photoContainer');
+        const carouselDots = document.getElementById('carouselDots');
+        
+        // 创建照片元素
+        photos.forEach((photo, index) => {
+            const photoDiv = document.createElement('div');
+            photoDiv.className = `absolute inset-0 transition-opacity duration-1000 ${index === 0 ? 'opacity-100' : 'opacity-0'}`;
+            photoDiv.innerHTML = `
+                <img src="${photo.url}" alt="照片${index + 1}" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            `;
+            photoContainer.appendChild(photoDiv);
+            
+            // 创建轮播点
+            const dot = document.createElement('button');
+            dot.className = `transition-all duration-500 rounded-full ${index === 0 ? 'bg-amber-400 w-12 h-3 shadow-lg shadow-amber-400/50' : 'bg-white/60 w-3 h-3 hover:bg-white/90 hover:w-4'}`;
+            dot.onclick = () => goToSlide(index);
+            carouselDots.appendChild(dot);
+        });
+        
+        function goToSlide(index) {
+            const slides = photoContainer.children;
+            const dots = carouselDots.children;
+            
+            slides[currentIndex].classList.remove('opacity-100');
+            slides[currentIndex].classList.add('opacity-0');
+            dots[currentIndex].className = 'transition-all duration-500 rounded-full bg-white/60 w-3 h-3 hover:bg-white/90 hover:w-4';
+            
+            currentIndex = index;
+            
+            slides[currentIndex].classList.remove('opacity-0');
+            slides[currentIndex].classList.add('opacity-100');
+            dots[currentIndex].className = 'transition-all duration-500 rounded-full bg-amber-400 w-12 h-3 shadow-lg shadow-amber-400/50';
+        }
+        
+        // 自动轮播
+        setInterval(() => {
+            goToSlide((currentIndex + 1) % photos.length);
+        }, 4000);
+
+    </script>
+</body>
+</html>
